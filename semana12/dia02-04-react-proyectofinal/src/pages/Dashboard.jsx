@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useFacturasStore } from '../store/facturasStore'
 import Loading from '../components/Loading'
 import { detectarDuplicados } from '../utils/detectarDuplicados'
+import FacturasChart from '../components/FacturasChart'
 
 const Dashboard = () => {
 
@@ -116,6 +117,13 @@ const Dashboard = () => {
         </section>
 
       )}
+
+      {/* COMPONENT - Gráfico de facturas */}
+      <FacturasChart
+        activas={facturasActivas.length}
+        anuladas={facturasAnuladas.length}
+        duplicadas={facturasDuplicadas.length}
+      />
 
     </main>
   )
