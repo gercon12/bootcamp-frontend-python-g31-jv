@@ -17,9 +17,9 @@ const App = () => {
   const [corredorEditar, setCorredorEditar] = useState(null)
 
   // Dirección de la API
-  const API_URL =
-    'https://apibox.vercel.app/wiCGqgAcbyEvefce2mjzfyyJKVTR6ivB/api/corredores'
+ // const API_URL =    'https://apibox.vercel.app/wiCGqgAcbyEvefce2mjzfyyJKVTR6ivB/api/corredores'
 
+const API_URL = 'http://127.0.0.1:5000/api/corredores'
 
   // ---------------- GET - CARGAR CORREDORES ----------------
 
