@@ -121,29 +121,29 @@
 
 // export default App
 
-// import MostrarTexto from "./components/MostrarTexto"
-
-// const App = () => {
-//   return (
-//     <section>
-//       <h1 className="text-2xl font-bold text-center">
-//         React + Eventos + useState(Hook)
-//       </h1>
-//       <MostrarTexto/>
-      
-//     </section>
-//   )
-// }
-
-import Contador from "./components/contador"
+import MostrarTexto from "./components/MostrarTexto"
 
 const App = () => {
-  return(
+  return (
     <section>
-      <h1>React + Eventos + useState(Hook)</h1>
-      <Contador/>
+      <h1 className="text-2xl font-bold text-center p-2 bg-amber-100">
+        React + Eventos + useState(Hook)
+      </h1>
+      <MostrarTexto/>
+      
     </section>
   )
 }
+
+// import Contador from "./components/contador"
+
+// const App = () => {
+//   return(
+//     <section>
+//       <h1>React + Eventos + useState(Hook)</h1>
+//       <Contador/>
+//     </section>
+//   )
+// }
 
 export default App

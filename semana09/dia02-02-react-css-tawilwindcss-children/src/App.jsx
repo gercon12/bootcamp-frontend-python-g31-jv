@@ -127,7 +127,7 @@ import './Card.css'
 
 const Card = ({children}) => {
   return(
-    <section className='card' style={{backgroundColor:'green', padding:'8px'}}>
+    <section className='card' style={{backgroundColor:'yellow', padding:'8px'}}>
       <h1 className='title'>Hola react!</h1>
 
       <p className='description'>
@@ -143,7 +143,7 @@ const Card = ({children}) => {
 
 const CardConTailwindCSS = () =>{
     return(
-    <section className='mt-4 bg-orange-100 w-[300px] p-4 flex flex-col'>
+    <section className='mt-4 bg-orange-100 w-75 p-4 flex flex-col'>
       <h1 className=' text-xl font-bold mb-2 text-center'>Hola react!</h1>
 
       <p className='text-center'>
@@ -160,10 +160,13 @@ const App = () => {
   return (
     <section>
       <h1 className='text-2xl text-center text-amber-700'>React + css</h1>
-      <Card/>
-        Estoy aprendiendo estilos con ReactJs
-      <Card/>
+      <Card>
+        Estoy aprendiendo estilos con ReactJs (Children)
+      </Card>
 
+
+      <Card/>
+      
       <CardConTailwindCSS/>
     </section>
     
